@@ -1,0 +1,7 @@
+node_modules/
+.mongo-data/
+dist/
+*.log
+.env
+.env.*
+!*.env.example

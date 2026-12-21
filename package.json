@@ -1,0 +1,12 @@
+{
+  "name": "local-ai-study-assistant",
+  "private": true,
+  "scripts": {
+    "install:all": "npm.cmd install && npm.cmd --prefix server install && npm.cmd --prefix client install",
+    "dev": "concurrently \"npm.cmd --prefix server run dev\" \"npm.cmd --prefix client run dev\"",
+    "start:mongo": "mongod --dbpath .mongo-data"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}
